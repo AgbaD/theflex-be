@@ -16,6 +16,7 @@ lerna-debug.log*
 .DS_Store
 
 # Tests
+temp_auto_push.bat
 /coverage
 /.nyc_output
 
@@ -29,14 +30,10 @@ lerna-debug.log*
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
 
-.env
 commands.txt
 *.pem
 
 data/*
+.gitignore
+config.bat
